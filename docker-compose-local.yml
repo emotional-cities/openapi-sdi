@@ -52,7 +52,7 @@ services:
           memory: 1G
 
   pygeoapi:
-    image: geopython/pygeoapi:latest
+    image: geopython/pygeoapi@sha256:870117c107ffed5a05123f4f0bc1ca64e3d799aa254262828e31149db565641f
     container_name: pygeoapi_es
     entrypoint:
       - /es-entrypoint.sh

@@ -2,7 +2,7 @@
 
 This GitHub mirror may be out of date.
 
-This repository is now maintained at [byteroad/emotionalcities-openapi-sdi]([byteroad/emotionalcities-openapi-sdi](https://codeberg.org/byteroad/emotionalcities-openapi-sdi). Please issue your contributions on this repository's new home on [Codeberg](https://codeberg.org/).
+This repository is now maintained at [byteroad/emotionalcities-openapi-sdi](https://codeberg.org/byteroad/emotionalcities-openapi-sdi). Please issue your contributions on this repository's new home on [Codeberg](https://codeberg.org/).
 
 To migrate your own project, please consult the following [guide](https://codeberg.org/geoamish/geoamish-migration/src/branch/master).
 
